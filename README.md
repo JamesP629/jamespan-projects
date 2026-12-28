@@ -19,6 +19,10 @@ Utilized KenPomRatings and Excel Models as well as @Risk from Palisade to simula
 ### [Diabetes Prediction Model](diabetes_analysis)
 Developed predictive models (logistic regression, decision tree, KNN, ANN, random forest) using R to classify patients’ diabetes risk based on clinical indicators.	
 Created an interactive Tableau dashboard to visualize key features and model outputs for presentation.	
+
+### [Customer Segmentation & Retention Analysis](marketing_analytics)
+Used SQL to clean two years of online retail transactions and segment 5,878 customers with RFM analysis. Built a Tableau dashboard and modeled the revenue impact of retention scenarios.
+
 ## Contact
 **Email:** *panjames@umich.edu*
 
